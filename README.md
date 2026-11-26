@@ -1,20 +1,66 @@
-<h1 align="center">Hi 👋, I'm Mukul Singh</h1>
-<h3 align="center">A passionate full Stack developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+# Hi there, I'm Mukul Singh! 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dakshmukul&label=Profile%20views&color=0e75b6&style=flat" alt="dakshmukul" /> </p>
+### 📊 Data Analyst | Business Intelligence | Process Automation
 
-- 🌱 I’m currently learning **React js**
+I'm a Data Analyst passionate about transforming raw data into meaningful insights and building solutions that simplify business processes.
 
-- 📫 How to reach me **dakshmukul15@gmail.com**
+I enjoy working with data, developing interactive dashboards, automating repetitive tasks, and finding ways to make data-driven decision-making more effective.
+<img align="right" alt="Coding" width="300" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mr-mukul-singh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mr-mukul-singh" height="30" width="40" /></a>
-</p>
+### 🚀 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+- 📊 Data Analyst with experience in data analysis, reporting, and process automation.
+- 💻 Skilled in SQL, Python, Power BI, and Advanced Excel.
+- ⚡ Experienced in Excel VBA automation and building interactive dashboards.
+- 🔍 Interested in data modeling, business intelligence, and data engineering.
+- ☁️ AWS Certified Cloud Practitioner.
+- 🌱 Currently exploring Microsoft Fabric, cloud technologies, and modern data engineering concepts.
+- 🎯 Continuously learning and building practical projects to strengthen my technical skills.
 
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dakshmukul&" alt="dakshmukul" /></p>
+### 🛠️ Technical Skills
+
+**Programming & Query Languages**
+
+- SQL
+- Python
+
+**Data Visualization & Business Intelligence**
+
+- Microsoft Power BI
+- DAX
+- Power Query
+
+**Microsoft Excel & Automation**
+
+- Advanced Excel
+- Excel VBA
+- Power Pivot
+- Pivot Tables & Dynamic Dashboards
+
+**Database & Data Management**
+
+- Microsoft SQL Server
+- Microsoft Access
+- Data Modeling
+- ETL & Data Transformation
+
+**Cloud & Data Platforms**
+
+- AWS
+- Microsoft Fabric (Currently Learning)
+
+---
+
+### 🤝 Let's Connect!
+
+I'm always interested in connecting with fellow data professionals, learning new technologies, and collaborating on interesting projects.
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/mr-mukul-singh/)
+- 📧 Email: dakshmukul15@gmail.com
+
+⭐ *"Turning data into insights, and insights into action."*
+
+Thanks for visiting my profile!
